@@ -4,7 +4,7 @@ It is recommended to create an Application Configuration before launching a samp
 
 1. Build and launch the sample application **com.ibm.streamsx.metrics.sample.SetupApplicationConfiguration**
 
-This application depends on the [streamsx.shell](https://github.com/IBMStreams/streamsx.shell) toolkit.
+   This application depends on the [streamsx.shell](https://github.com/IBMStreams/streamsx.shell) toolkit.
 
 2. Build and launch the sample application **com.ibm.streamsx.metrics.sample.MetricsSource.ApplicationConfiguration**
 

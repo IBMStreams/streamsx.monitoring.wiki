@@ -15,12 +15,12 @@ It is recommended to use the Java version that is part of the Streams installati
 
 # Build the toolkit
 
-Run the following command in the `streamsx.metrics` directory:
+Run the following command in the `streamsx.monitoring` directory:
 
     ant all
 
 # Build the samples
 
-Run the following command in the `streamsx.metrics` directory to build all projects in the `samples` directory:
+Run the following command in the `streamsx.monitoring` directory to build all projects in the `samples` directory:
 
     ant build-all-samples

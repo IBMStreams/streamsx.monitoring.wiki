@@ -1,1 +1,1 @@
-Welcome to the streamsx.metrics wiki!
+Welcome to the streamsx.monitoring wiki!

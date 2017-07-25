@@ -6,7 +6,7 @@
 # Build the sample
 
 Change to the sample directory, e.g. `
-samples/com.ibm.streamsx.metrics.sample.MetricsSource.MemoryMetrics`
+samples/com.ibm.streamsx.monitoring.sample.MetricsSource.MemoryMetrics`
 
 This sample application monitors the metrics *nMemoryConsumption* and *nResidentMemoryConsumption* of all jobs and PEs in the specified domain.
 
@@ -25,7 +25,7 @@ The sample application requires the following submission time parameters:
 
 Launch the sample application, e.g.
 
-    streamtool submitjob output/com.ibm.streamsx.metrics.sample.MetricsSource.MemoryMetrics.Main.sab -P user=streamsuser -P password=streamsuser -P domainId=StreamsDomain -P connectionURL=service:jmx:jmxmp://hostname:9975
+    streamtool submitjob output/com.ibm.streamsx.monitoring.sample.MetricsSource.MemoryMetrics.Main.sab -P user=streamsuser -P password=streamsuser -P domainId=StreamsDomain -P connectionURL=service:jmx:jmxmp://hostname:9975
 
 The application traces the received metric value change notifications.
 You could display them with the following command, e.g. if your job has PE Id 0:
